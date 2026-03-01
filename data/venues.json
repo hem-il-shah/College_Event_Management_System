@@ -1,0 +1,77 @@
+[
+  {
+    "id": "d1322cdd-0cc0-4615-89ec-471361810f99",
+    "name": "Main Auditorium",
+    "capacity": 1000,
+    "facilities": [
+      "Stage",
+      "AV System",
+      "AC",
+      "Wi-Fi",
+      "Green Room",
+      "Parking"
+    ],
+    "contact": "Facility Manager",
+    "booking_status": "Available",
+    "floor": "Ground"
+  },
+  {
+    "id": "e2794f50-935b-42f4-afeb-3423488cb76a",
+    "name": "Open Amphitheater",
+    "capacity": 1500,
+    "facilities": [
+      "Open Stage",
+      "Lighting",
+      "Seating",
+      "Parking"
+    ],
+    "contact": "Outdoor Team",
+    "booking_status": "Available",
+    "floor": "Ground"
+  },
+  {
+    "id": "12470087-59a1-4ea4-8f5e-22027efaecda",
+    "name": "Seminar Hall A",
+    "capacity": 200,
+    "facilities": [
+      "Projector",
+      "AC",
+      "Podium",
+      "Whiteboard",
+      "Wi-Fi"
+    ],
+    "contact": "Admin Office",
+    "booking_status": "Available",
+    "floor": "1st"
+  },
+  {
+    "id": "882629e9-821e-4314-b5d9-08d1744fe0ec",
+    "name": "Sports Ground",
+    "capacity": 3000,
+    "facilities": [
+      "Ground",
+      "Track",
+      "Scoreboard",
+      "Equipment Room",
+      "Flood Lights"
+    ],
+    "contact": "Sports Officer",
+    "booking_status": "Available",
+    "floor": "Ground"
+  },
+  {
+    "id": "80576541-8710-492a-aff2-c91d28fe4aeb",
+    "name": "Innovation Center",
+    "capacity": 150,
+    "facilities": [
+      "3D Printers",
+      "VR Lab",
+      "Servers",
+      "Workstations",
+      "Lounge"
+    ],
+    "contact": "Innovation Cell",
+    "booking_status": "Booked",
+    "floor": "3rd"
+  }
+]

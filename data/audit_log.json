@@ -1,0 +1,9 @@
+[
+  {
+    "id": "74fc699b-7771-49d3-b7c8-5cb976fd7294",
+    "timestamp": "2026-03-01 21:59:53.951915",
+    "user": "admin",
+    "action": "LOGIN",
+    "details": "User 'admin' logged in successfully."
+  }
+]

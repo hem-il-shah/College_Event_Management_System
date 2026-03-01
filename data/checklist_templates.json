@@ -1,0 +1,50 @@
+[
+  {
+    "id": "e1bb63fd-02ee-4c50-872c-5de29cedd6d7",
+    "name": "Pre-Event Checklist",
+    "items": [
+      "Confirm venue booking",
+      "Finalize speakers/performers",
+      "Send invitations",
+      "Setup registration system",
+      "Confirm catering",
+      "Arrange AV equipment",
+      "Brief volunteers",
+      "Prepare contingency plan",
+      "Send reminders to registrants",
+      "Print event materials"
+    ]
+  },
+  {
+    "id": "89885ff8-4572-4401-a087-ef2c857fcd8f",
+    "name": "Day-of-Event Checklist",
+    "items": [
+      "Arrive 2 hours early",
+      "Setup registration desks",
+      "Test AV equipment",
+      "Brief all volunteers",
+      "Arrange seating",
+      "Setup welcome banner",
+      "Confirm catering delivery",
+      "Medical station ready",
+      "Security in place",
+      "Social media updates live"
+    ]
+  },
+  {
+    "id": "30a9c3df-4d6e-449a-97b0-04a82ee52952",
+    "name": "Post-Event Checklist",
+    "items": [
+      "Collect attendance data",
+      "Send thank-you emails",
+      "Collect feedback forms",
+      "Issue certificates",
+      "Submit financial report",
+      "Archive event media",
+      "Write event summary report",
+      "Acknowledge sponsors",
+      "Update website",
+      "Debrief with team"
+    ]
+  }
+]

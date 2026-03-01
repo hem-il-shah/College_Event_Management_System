@@ -1,0 +1,23 @@
+[
+  {
+    "id": "449f7c27-ef1f-4067-84b6-e27f78d67d08",
+    "message": "Cultural Night registrations are filling up fast!",
+    "type": "warning",
+    "date": "2026-03-01 21:46:36.726926",
+    "read": true
+  },
+  {
+    "id": "b975b486-dd90-4162-ae91-6b4ee0632899",
+    "message": "Tech Symposium speaker lineup announced!",
+    "type": "info",
+    "date": "2026-03-01 21:46:36.726926",
+    "read": true
+  },
+  {
+    "id": "fe2c801b-7432-459d-83d2-b431e92eefb2",
+    "message": "Hackathon results are out \u2014 check winners!",
+    "type": "success",
+    "date": "2026-03-01 21:46:36.726926",
+    "read": true
+  }
+]

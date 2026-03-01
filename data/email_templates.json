@@ -1,0 +1,42 @@
+[
+  {
+    "id": "b2c36261-fc41-4bf4-b40b-5744af6498bb",
+    "name": "Event Invitation",
+    "subject": "You're Invited: {{event_name}}",
+    "body": "Dear {{name}},\n\nWe are delighted to invite you to {{event_name}} on {{date}} at {{venue}}.\n\nPlease register at your earliest convenience.\n\nBest Regards,\n{{organizer}}",
+    "tags": [
+      "invitation",
+      "general"
+    ]
+  },
+  {
+    "id": "3bb80041-2118-49b4-a38e-cbc0d9e1b60b",
+    "name": "Registration Confirmation",
+    "subject": "Registration Confirmed: {{event_name}}",
+    "body": "Dear {{name}},\n\nYour registration for {{event_name}} has been confirmed!\n\nEvent Details:\n\ud83d\udcc5 Date: {{date}}\n\ud83d\udccd Venue: {{venue}}\n\ud83d\udd50 Time: {{time}}\n\nYour Registration ID: {{reg_id}}\n\nSee you there!\n{{organizer}}",
+    "tags": [
+      "confirmation",
+      "registration"
+    ]
+  },
+  {
+    "id": "7aab91ab-b94b-4273-a5d0-a07fa6589d94",
+    "name": "Certificate Issued",
+    "subject": "Your Certificate is Ready: {{event_name}}",
+    "body": "Dear {{name}},\n\nCongratulations! Your participation certificate for {{event_name}} is ready.\n\nThank you for your participation.\n\n{{organizer}}",
+    "tags": [
+      "certificate",
+      "post-event"
+    ]
+  },
+  {
+    "id": "85f36ccc-e3a1-4a3f-806c-e1d919120943",
+    "name": "Event Reminder",
+    "subject": "Reminder: {{event_name}} is Tomorrow!",
+    "body": "Dear {{name}},\n\nThis is a friendly reminder that {{event_name}} is scheduled for tomorrow, {{date}} at {{venue}}.\n\nWe look forward to seeing you!\n\n{{organizer}}",
+    "tags": [
+      "reminder",
+      "communication"
+    ]
+  }
+]
